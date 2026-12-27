@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrey Singh | Data, AI and product projects</title>
+<meta name="description" content="Live projects by Shrey Singh, IIT Kharagpur: an AI assistant with a digital twin, a text-to-SQL agent, AI search, simulations and dashboards.">
+<meta property="og:title" content="Shrey Singh | Data, AI and product projects">
+<meta property="og:description" content="Six projects you can open and try, with code and test results.">
+<meta property="og:image" content="https://s-blip-hub.github.io/img/cooltwin.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="where">IIT Kharagpur, B.Arch 2027</p>
+  <h1>Shrey Singh</h1>
+  <p class="lead">I build data and AI tools for buildings and campuses, then test them. Every project here has open code and measured results.</p>
+  <nav>
+    <a href="https://github.com/S-blip-hub">GitHub</a>
+    <a href="https://www.linkedin.com/in/shrey-singh-175270251">LinkedIn</a>
+    <a href="mailto:shreysinghrajpoot@gmail.com">Email</a>
+  </nav>
+</header>
+<main>
+  <article>
+    <a class="shot" href="https://s-blip-hub.github.io/cooltwin/"><img src="img/cooltwin.jpg" alt="CoolTwin Studio showing hostel rooms coloured by temperature" width="1100" height="478"></a>
+    <div>
+      <h2>CoolTwin</h2>
+      <p>A digital twin that finds the cheapest way to cool hostel rooms without air-conditioning, with an AI assistant that answers from the project documents and runs the simulator.</p>
+      <p class="proof"><b>97%</b> top-1 accuracy for the fast ML model that picks the best fix, tested on 1,000 unseen simulated rooms</p>
+      <p class="stack">Python, SciPy, scikit-learn, RAG, LLM tool calling</p>
+      <p class="go"><a href="https://s-blip-hub.github.io/cooltwin/">Open live</a><a href="https://github.com/S-blip-hub/cooltwin">Code</a></p>
+    </div>
+  </article>
+  <article>
+    <a class="shot" href="https://s-blip-hub.github.io/iaq-occupancy-dashboard/dashboard/"><img src="img/air-quality.jpg" alt="Dashboard with daily carbon dioxide and occupancy charts" width="1100" height="479"></a>
+    <div>
+      <h2>Indoor air quality dashboard</h2>
+      <p>55 days of sensor readings turned into a dashboard, plus an LLM agent that turns plain questions into read-only SQL.</p>
+      <p class="proof"><b>92%</b> of 36 test questions answered with the right rows, using an open-source 7B model</p>
+      <p class="stack">Python, SQL, JavaScript, LLM agent, CI</p>
+      <p class="go"><a href="https://s-blip-hub.github.io/iaq-occupancy-dashboard/dashboard/">Open live</a><a href="https://github.com/S-blip-hub/iaq-occupancy-dashboard">Code</a></p>
+    </div>
+  </article>
+  <article>
+    <a class="shot" href="https://s-blip-hub.github.io/kgp-eats/"><img src="img/kgp-eats.jpg" alt="KGP Eats home page with suggestions for a cheap paratha" width="1100" height="490"></a>
+    <div>
+      <h2>KGP Eats</h2>
+      <p>A web app for finding food on campus, built on a Developers' Society brief, with reviews, owner accounts and AI search.</p>
+      <p class="proof"><b>92.5%</b> of 40 test requests got a suitable first suggestion with AI search, up from 65% with word search</p>
+      <p class="stack">FastAPI, SQLite, JavaScript, embeddings, LLM re-ranking</p>
+      <p class="go"><a href="https://s-blip-hub.github.io/kgp-eats/">Open live</a><a href="https://github.com/S-blip-hub/kgp-eats">Code</a></p>
+    </div>
+  </article>
+  <article>
+    <a class="shot" href="https://s-blip-hub.github.io/kgp-lifegrid/dashboard/"><img src="img/lifegrid.jpg" alt="LifeGrid command dashboard mock-up with drill results" width="1100" height="478"></a>
+    <div>
+      <h2>KGP LifeGrid</h2>
+      <p>A campus safety concept: SOS alerts are routed to the right responder and stay open until someone confirms the student is safe.</p>
+      <p class="proof"><b>20.6 s</b> median time to acknowledge 131 simulated alerts, against a 60 s target</p>
+      <p class="stack">TypeScript, C++, LLM triage with human review</p>
+      <p class="go"><a href="https://s-blip-hub.github.io/kgp-lifegrid/dashboard/">Open live</a><a href="https://github.com/S-blip-hub/kgp-lifegrid">Code</a></p>
+    </div>
+  </article>
+  <article>
+    <a class="shot" href="https://s-blip-hub.github.io/campus-digital-twin/web/"><img src="img/campus.jpg" alt="Map of a schematic campus with roads drawn by number of trips" width="1100" height="505"></a>
+    <div>
+      <h2>Campus Digital Twin</h2>
+      <p>5,000 simulated residents follow five weekday timetables, showing which roads and buildings fill up and when.</p>
+      <p class="proof"><b>27,000</b> trips simulated per weekday, reported every 15 minutes</p>
+      <p class="stack">Python, NetworkX, SQL, TypeScript</p>
+      <p class="go"><a href="https://s-blip-hub.github.io/campus-digital-twin/web/">Open live</a><a href="https://github.com/S-blip-hub/campus-digital-twin">Code</a></p>
+    </div>
+  </article>
+  <article>
+    <a class="shot" href="https://github.com/S-blip-hub/parking-twin"><img src="img/parking.jpg" alt="Bar charts comparing six parking scenarios" width="1100" height="380"></a>
+    <div>
+      <h2>Parking Twin</h2>
+      <p>A fast scenario model that tests growth, pricing, closures and events on campus parking before anything is built.</p>
+      <p class="proof"><b>60</b> parking zones and 30 places to live, compared across six scenarios</p>
+      <p class="stack">Go, Python</p>
+      <p class="go"><a href="https://github.com/S-blip-hub/parking-twin">Code and results</a></p>
+    </div>
+  </article>
+</main>
+<footer>Campus and room figures come from simulations unless a project page says they were measured.</footer>
+</body>
+</html>
